@@ -19,7 +19,7 @@ app.include_router(tickets_router)
 
 
 
-@app.get("/healthz",include_in_schema=False)
+@app.get("/livez",include_in_schema=False)
 async def health_check():
     return {"status":"ok"}
 
